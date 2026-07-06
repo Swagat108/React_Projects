@@ -46,7 +46,7 @@ function TodoItem({todo}) {
             setIsTodoEditable(!isTodoEditable);
           }
         }}
-        disabled={todo.completed}
+        disabled={todo.isCompleted}
       >
         {isTodoEditable ? "📁" : "✏️"}
       </button>
